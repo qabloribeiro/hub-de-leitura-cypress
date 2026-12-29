@@ -1,0 +1,24 @@
+{
+  "name": "hub-de-leitura-cypress",
+  "version": "1.0.0",
+  "description": "Exercício do módulo de Automações de testes de UI",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qabloribeiro/hub-de-leitura-cypress.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/qabloribeiro/hub-de-leitura-cypress/issues"
+  },
+  "homepage": "https://github.com/qabloribeiro/hub-de-leitura-cypress#readme",
+  "devDependencies": {
+    "cypress": "^16.7.0"
+  }
+}
