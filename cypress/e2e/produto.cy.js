@@ -18,7 +18,7 @@ describe('Funcionalidade: Catálogo de livros', () => {
         cy.get('.btn-primary').last().click()
     });
 
-    it.only('Deve exibir mensagem quando nenhum livro for encontrado na busca', () => {
+    it('Deve exibir mensagem quando nenhum livro for encontrado na busca', () => {
         cy.get('#search-input').type('Livro Inexistente XYZ')
         cy.get('#results-count').should('contain', 'Nenhum livro encontrado')
     });
